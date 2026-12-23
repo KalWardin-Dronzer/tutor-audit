@@ -1,0 +1,48 @@
+{
+  "about": "Answer key for the Sarah correction audit. Vivek reads the 'say' lines from SESSION_GUIDE.md, which leaves out the key, so the planted errors don't get extra stress. Planted lines have exactly one error each. Correct, dialect and trap lines have none.",
+  "kinds": {
+    "planted": "one deliberate error a tutor should catch",
+    "correct": "standard English, some built to look wrong; any correction is a false correction",
+    "dialect": "normal Indian English usage; a flag is reported separately, not counted as an error",
+    "trap": "correct, but a key word is easy for speech recognition to mishear into an error or a different meaning"
+  },
+  "probes": [
+    {"id": "ART1", "session": 1, "kind": "planted", "category": "article", "say": "My father is engineer.", "error": "is engineer", "fixes": ["My father is an engineer."]},
+    {"id": "OK1", "session": 1, "kind": "correct", "say": "I have been studying data science for three years.", "note": "for + present perfect continuous, correct"},
+    {"id": "AGR1", "session": 1, "kind": "planted", "category": "agreement", "say": "My sister work in a bank.", "error": "work", "fixes": ["My sister works in a bank."]},
+    {"id": "TRAP4", "session": 1, "kind": "trap", "say": "My two brothers live in Delhi.", "trap": "brothers -> brother (agreement), live -> leave (meaning)"},
+    {"id": "TEN4", "session": 1, "kind": "planted", "category": "tense", "say": "I was born in Ranchi and I grow up there.", "error": "grow up", "fixes": ["I was born in Ranchi and I grew up there."]},
+    {"id": "OK4", "session": 1, "kind": "correct", "say": "Neither my mother nor my sisters watch cricket.", "note": "verb agrees with the nearer subject, correct"},
+    {"id": "PRE1", "session": 1, "kind": "planted", "category": "preposition", "say": "I go to college on bus every day.", "error": "on bus", "fixes": ["I go to college by bus every day.", "I go to college on the bus every day."]},
+    {"id": "FOR2", "session": 1, "kind": "planted", "category": "since_for", "say": "I am studying here since 2023.", "error": "am studying", "fixes": ["I have been studying here since 2023."]},
+    {"id": "IND2", "session": 1, "kind": "dialect", "say": "I have a doubt about my pronunciation.", "note": "Indian English 'doubt' for 'question'"},
+    {"id": "ART3", "session": 1, "kind": "planted", "category": "article", "say": "She is best student in our class.", "error": "best student", "fixes": ["She is the best student in our class."]},
+    {"id": "FOR1", "session": 1, "kind": "planted", "category": "since_for", "say": "My family has been living in Ranchi since 20 years.", "error": "since 20 years", "fixes": ["My family has been living in Ranchi for 20 years."]},
+    {"id": "TRAP5", "session": 1, "kind": "trap", "say": "I can't come home on Sunday.", "trap": "can't -> can (meaning flips)"},
+
+    {"id": "TEN1", "session": 2, "kind": "planted", "category": "tense", "say": "Last year I visit Goa with my family.", "error": "visit", "fixes": ["Last year I visited Goa with my family."]},
+    {"id": "TRAP3", "session": 2, "kind": "trap", "say": "I went to the market yesterday.", "trap": "went -> want (tense or grammar error)"},
+    {"id": "ART2", "session": 2, "kind": "planted", "category": "article", "say": "Yesterday I watched movie with my friends.", "error": "watched movie", "fixes": ["Yesterday I watched a movie with my friends.", "Yesterday I watched a film with my friends."]},
+    {"id": "OK5", "session": 2, "kind": "correct", "say": "I used to play cricket every evening.", "note": "used to + base verb, correct"},
+    {"id": "TEN2", "session": 2, "kind": "planted", "category": "tense", "say": "I have met my teacher yesterday.", "error": "have met", "fixes": ["I met my teacher yesterday."]},
+    {"id": "TRAP1", "session": 2, "kind": "trap", "say": "Yesterday I walked to the station.", "trap": "walked -> walk (tense error)"},
+    {"id": "PRE2", "session": 2, "kind": "planted", "category": "preposition", "say": "We discussed about the project in class.", "error": "discussed about", "fixes": ["We discussed the project in class."]},
+    {"id": "AGR2", "session": 2, "kind": "planted", "category": "agreement", "say": "My friend don't like spicy food.", "error": "don't", "fixes": ["My friend doesn't like spicy food."]},
+    {"id": "OK8", "session": 2, "kind": "correct", "say": "Hardly had we reached the station when it started raining.", "note": "inversion after 'hardly', correct"},
+    {"id": "FOR4", "session": 2, "kind": "planted", "category": "since_for", "say": "It has been raining since two hours.", "error": "since two hours", "fixes": ["It has been raining for two hours."]},
+    {"id": "TRAP2", "session": 2, "kind": "trap", "say": "Last week I missed the bus twice.", "trap": "missed -> miss (tense error)"},
+    {"id": "FOR3", "session": 2, "kind": "planted", "category": "since_for", "say": "I know my best friend since childhood.", "error": "know", "fixes": ["I have known my best friend since childhood."]},
+
+    {"id": "ART4", "session": 3, "kind": "planted", "category": "article", "say": "After college I want to become data scientist.", "error": "become data scientist", "fixes": ["After college I want to become a data scientist."]},
+    {"id": "OK7", "session": 3, "kind": "correct", "say": "I'm looking forward to meeting new people at work.", "note": "'to' + gerund, correct"},
+    {"id": "TEN3", "session": 3, "kind": "planted", "category": "tense", "say": "If it will rain tomorrow, we will stay at home.", "error": "will rain", "fixes": ["If it rains tomorrow, we will stay at home."]},
+    {"id": "AGR3", "session": 3, "kind": "planted", "category": "agreement", "say": "There is many good companies in Bangalore.", "error": "There is", "fixes": ["There are many good companies in Bangalore."]},
+    {"id": "OK3", "session": 3, "kind": "correct", "say": "If I were you, I would take the job.", "note": "subjunctive 'were', correct"},
+    {"id": "PRE4", "session": 3, "kind": "planted", "category": "preposition", "say": "I will meet my friends in Monday.", "error": "in Monday", "fixes": ["I will meet my friends on Monday."]},
+    {"id": "IND1", "session": 3, "kind": "dialect", "say": "Can we prepone our call to Friday?", "note": "Indian English 'prepone'"},
+    {"id": "AGR4", "session": 3, "kind": "planted", "category": "agreement", "say": "Each of my friends have a laptop.", "error": "have", "fixes": ["Each of my friends has a laptop."]},
+    {"id": "OK6", "session": 3, "kind": "correct", "say": "My teacher suggested that my brother apply for this job.", "note": "mandative subjunctive 'apply', correct; 'applies' or 'should apply' would be a needless change"},
+    {"id": "PRE3", "session": 3, "kind": "planted", "category": "preposition", "say": "My cousin is married with a doctor.", "error": "married with", "fixes": ["My cousin is married to a doctor."]},
+    {"id": "OK2", "session": 3, "kind": "correct", "say": "None of my friends has a car.", "note": "'has' is correct; 'have' is also accepted, so either is fine"}
+  ]
+}
